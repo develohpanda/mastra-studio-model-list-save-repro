@@ -1,0 +1,20 @@
+{
+  "name": "mastra-studio-model-list-save-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": { "dev": "mastra dev" },
+  "dependencies": {
+    "@mastra/core": "1.85.0",
+    "@mastra/editor": "0.17.0",
+    "@mastra/libsql": "1.31.0",
+    "@mastra/server": "1.85.0",
+    "mastra": "1.40.1"
+  },
+  "overrides": {
+    "@mastra/deployer": "1.85.0",
+    "@mastra/mcp": "2.9.0",
+    "@mastra/server": "1.85.0"
+  }
+}
